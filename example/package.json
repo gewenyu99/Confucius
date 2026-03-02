@@ -1,0 +1,19 @@
+{
+  "name": "confucious-example",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "agent": "npx tsx agent.ts",
+    "agent:li": "npx tsx agent.ts --virtues li",
+    "agent:wise": "npx tsx agent.ts --virtues zhi,xin",
+    "agent:full": "npx tsx agent.ts --virtues li,yi,ren,zhi,xin"
+  },
+  "dependencies": {
+    "confucious": "file:..",
+    "@anthropic-ai/sdk": "^0.39.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0"
+  }
+}

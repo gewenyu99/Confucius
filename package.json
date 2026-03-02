@@ -1,0 +1,98 @@
+{
+  "name": "confucious",
+  "version": "0.1.0",
+  "description": "Prompt augments rooted in the Five Virtues — teach your AI agents to act with Li",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./li": {
+      "types": "./dist/virtues/li.d.ts",
+      "import": "./dist/virtues/li.js",
+      "default": "./dist/virtues/li.js"
+    },
+    "./yi": {
+      "types": "./dist/virtues/yi.d.ts",
+      "import": "./dist/virtues/yi.js",
+      "default": "./dist/virtues/yi.js"
+    },
+    "./ren": {
+      "types": "./dist/virtues/ren.d.ts",
+      "import": "./dist/virtues/ren.js",
+      "default": "./dist/virtues/ren.js"
+    },
+    "./zhi": {
+      "types": "./dist/virtues/zhi.d.ts",
+      "import": "./dist/virtues/zhi.js",
+      "default": "./dist/virtues/zhi.js"
+    },
+    "./xin": {
+      "types": "./dist/virtues/xin.d.ts",
+      "import": "./dist/virtues/xin.js",
+      "default": "./dist/virtues/xin.js"
+    },
+    "./lunyu": {
+      "types": "./dist/works/lunyu.d.ts",
+      "import": "./dist/works/lunyu.js",
+      "default": "./dist/works/lunyu.js"
+    },
+    "./daxue": {
+      "types": "./dist/works/daxue.d.ts",
+      "import": "./dist/works/daxue.js",
+      "default": "./dist/works/daxue.js"
+    },
+    "./zhongyong": {
+      "types": "./dist/works/zhongyong.d.ts",
+      "import": "./dist/works/zhongyong.js",
+      "default": "./dist/works/zhongyong.js"
+    },
+    "./mengzi": {
+      "types": "./dist/works/mengzi.d.ts",
+      "import": "./dist/works/mengzi.js",
+      "default": "./dist/works/mengzi.js"
+    },
+    "./xiaojing": {
+      "types": "./dist/works/xiaojing.d.ts",
+      "import": "./dist/works/xiaojing.js",
+      "default": "./dist/works/xiaojing.js"
+    },
+    "./chunqiu": {
+      "types": "./dist/works/chunqiu.d.ts",
+      "import": "./dist/works/chunqiu.js",
+      "default": "./dist/works/chunqiu.js"
+    },
+    "./yijing": {
+      "types": "./dist/works/yijing.d.ts",
+      "import": "./dist/works/yijing.js",
+      "default": "./dist/works/yijing.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test --import tsx test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "prompt",
+    "system-prompt",
+    "confucius",
+    "virtues",
+    "cli",
+    "sdk"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.4.0"
+  }
+}
